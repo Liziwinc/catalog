@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Courses Catalog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__container">
+        <h6 class="header__subtitle">Enjoy your studying!</h6>
+        <h1 class="header__title">Our online courses</h1>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <section class="toolbar">
+          <div class="filters">
+            <button
+              class="filter-button filter-button--active"
+              type="button"
+              data-filter="all"
+            >
+              All
+            </button>
+            <button class="filter-button" type="button" data-filter="marketing">
+              Marketing
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="management"
+            >
+              Management
+            </button>
+            <button class="filter-button" type="button" data-filter="hr">
+              HR & Recruting
+            </button>
+            <button class="filter-button" type="button" data-filter="design">
+              Design
+            </button>
+            <button
+              class="filter-button"
+              type="button"
+              data-filter="development"
+            >
+              Development
+            </button>
+          </div>
+
+          <form class="search-form" role="search" onsubmit="return false;">
+            <div class="search-form__wrapper">
+              <input
+                class="search-form__input"
+                type="text"
+                placeholder="Search course..."
+                aria-label="Search courses"
+                autocomplete="off"
+              />
+              <svg
+                class="search-form__icon"
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M7.05405 1.62162C4.05361 1.62162 1.62162 4.05361 1.62162 7.05405C1.62162 10.0545 4.05361 12.4865 7.05405 12.4865C8.55291 12.4865 9.90906 11.8804 10.8927 10.8981C11.8783 9.91404 12.4865 8.55577 12.4865 7.05405C12.4865 4.05361 10.0545 1.62162 7.05405 1.62162ZM0.196533 7.05405C0.196533 3.26693 3.26693 0.196533 7.05405 0.196533C10.8412 0.196533 13.9116 3.26693 13.9116 7.05405C13.9116 8.69211 13.3364 10.1969 12.3783 11.3761L15.3055 14.2982C15.584 14.5762 15.5844 15.0272 15.3065 15.3056C15.0285 15.5841 14.5774 15.5845 14.299 15.3066L11.3702 12.3833C10.1918 13.3385 8.68937 13.9116 7.05405 13.9116C3.26693 13.9116 0.196533 10.8412 0.196533 7.05405Z"
+                  fill="#9A9CA5"
+                />
+              </svg>
+            </div>
+          </form>
+        </section>
+
+        <section class="cards">
+          <div class="cards__grid"></div>
+        </section>
+
+        <button class="more-button" type="button">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M2.09961 2C2.65189 2 3.09961 2.44772 3.09961 3V7.43632C4.75764 4.20928 8.11959 2 11.9996 2C16.3552 2 20.058 4.78413 21.4303 8.66675C21.6144 9.18747 21.3414 9.75879 20.8207 9.94284C20.3 10.1269 19.7287 9.85396 19.5446 9.33325C18.4459 6.22472 15.4813 4 11.9996 4C9.03957 4 6.45326 5.60799 5.06955 8H8.09957C8.65186 8 9.09957 8.44772 9.09957 9C9.09957 9.55228 8.65186 10 8.09957 10H2.09961C1.54732 10 1.09961 9.55228 1.09961 9V3C1.09961 2.44772 1.54732 2 2.09961 2Z"
+              fill="#424551"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M3.17664 14.0572C3.69736 13.8731 4.26868 14.146 4.45273 14.6668C5.55144 17.7753 8.51608 20 11.9978 20C14.9578 20 17.5441 18.392 18.9278 16H15.8978C15.3455 16 14.8978 15.5523 14.8978 15C14.8978 14.4477 15.3455 14 15.8978 14H21.8977C22.45 14 22.8977 14.4477 22.8977 15V21C22.8977 21.5523 22.45 22 21.8977 22C21.3455 22 20.8977 21.5523 20.8977 21V16.5637C19.2397 19.7907 15.8778 22 11.9978 22C7.64215 22 3.93936 19.2159 2.56705 15.3332C2.383 14.8125 2.65593 14.2412 3.17664 14.0572Z"
+              fill="#424551"
+            />
+          </svg>
+          Load more
+        </button>
+      </div>
+    </main>
+
+    <template id="card-template">
+      <article class="card">
+        <div class="card__image-wrapper">
+          <img class="card__image" src="" alt="" />
+        </div>
+        <div class="card__content">
+          <div class="card__badge">
+            <span class="card__tag"></span>
+          </div>
+          <h2 class="card__title"></h2>
+          <div class="card__footer">
+            <span class="card__price"></span>
+            <span class="card__divider">|</span>
+            <span class="card__author"></span>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
